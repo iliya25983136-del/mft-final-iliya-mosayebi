@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Work Sans", sans-serif;
+  --font-mono: "Space Mono", monospace;
+  --color-primary: #a259ff;
+  --color-bg: #2b2b2b;
+  --color-card: #3b3b3b;
+}
