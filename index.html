@@ -1,48 +1,36 @@
-<body class="bg-bg text-white font-sans">
-  <!-- ===== Header ===== -->
-  <header id="header" class="sticky top-0 z-50 bg-bg/90 backdrop-blur">
-    <div
-      class="mx-auto flex max-w-[1240px] items-center justify-between px-5 py-5"
-    >
-      <!-- Logo -->
-      <a href="#" class="flex items-center gap-3">
-        <img src="../../assets/icons/logo/" alt="" class="h-6 w-6" />
-        <span class="font-mono text-xl font-bold">NFT Marketplace</span>
-      </a>
-
-      <!-- Desktop menu -->
-      <nav class="hidden items-center gap-8 md:flex">
-        <a href="#trending" class="text-sm font-semibold hover:text-primary"
-          >Marketplace</a
-        >
-        <a href="#creators" class="text-sm font-semibold hover:text-primary"
-          >Rankings</a
-        >
-        <a href="#newsletter" class="text-sm font-semibold hover:text-primary"
-          >Connect a wallet</a
-        >
-        <a
-          href="#signup"
-          class="rounded-2xl bg-primary px-6 py-3 text-sm font-semibold hover:opacity-90"
-        >
-          Sign Up
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NFT Marketplace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" href="data:," />
+    <link href="src/css/style.css" rel="stylesheet" />
+  </head>
+  <body class="bg-bg text-white font-sans">
+    <header id="header" class="sticky top-0 z-50 bg-bg/90 backdrop-blur">
+      <div
+        class="mx-auto max-w-[1240px] flex items-center justify-between px-5 py-5"
+      >
+        <a href="#" class="flex items-center gap-3">
+          <img
+            src="/public/assets/icons/logo/Storefront.svg"
+            alt=""
+            class="h-6 w-6"
+          />
+          <span class="font-mono text-xl font-bold">NFT Marketplace</span>
         </a>
-      </nav>
+        <nav>
+          <a href="#trending" class="hover:text-blue-500">Marketplace</a>
+          <a href="#" class="hover:text-blue-500">Rankings</a>
+          <a href="#" class="hover:text-blue-500">Connect a wallet</a>
+          <a href="#" class="hover:text-blue-500"> Sign Up</a>
+        </nav>
+      </div>
+    </header>
 
-      <!-- Hamburger (mobile only) -->
-      <button id="menu-btn" class="md:hidden" aria-label="Open menu">
-        <svg
-          class="h-7 w-7"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          viewBox="0 0 24 24"
-        >
-          <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
-        </svg>
-      </button>
-    </div>
-  </header>
-
-  <script type="module" src="/src/js/main.js"></script>
-</body>
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>
