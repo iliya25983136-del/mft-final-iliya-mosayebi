@@ -169,7 +169,7 @@
           </article>
         </div>
       </section>
-      <!-- ===== Top Creators (gap 60، padding 80) ===== -->
+
       <section id="creaators" class="container-x flex flex-col gap-14 py-20">
         <div class="flex flex-wrap items-end justify-between gap-4">
           <div>
@@ -180,7 +180,7 @@
           </div>
           <a
             href="#creators"
-            class="flex h-[60px] items-center gap-2 rounded-[20px] border-2 border-primary px-[50px] font-semibold"
+            class="flex h-14 items-center gap-2 rounded-[20px] border-2 border-primary px-12 font-semibold"
           >
             <img
               src="/public/assets/icons/logo/RocketLaunch purple.svg"
@@ -211,16 +211,29 @@
         </div>
       </section>
 
-      <!-- ===== Browse Categories (gap 60، padding 80) ===== -->
-      <section
-        id="categories"
-        class="container-x flex flex-col gap-[60px] py-20"
-      >
+      <section id="categories" class="container-x flex flex-col gap-14 py-20">
         <h2 class="section-title">Browse Categories</h2>
+
         <div
           id="categories-list"
-          class="grid gap-[30px] sm:grid-cols-2 lg:grid-cols-4"
-        ></div>
+          class="grid gap-7 sm:grid-cols-2 lg:grid-cols-4"
+        >
+          <article class="overflow-hidden rounded-2xl bg-card">
+            <div class="relative">
+              <img
+                src="/public/assets/images/categories/art.png"
+                alt=""
+                class="aspect-square w-full object-cover"
+              />
+              <img
+                src="/public/assets/icons/categories/art.svg"
+                alt=""
+                class="absolute left-1/2 top-1/2 h-16 w-16 -translate-x-1/2 -translate-y-1/2"
+              />
+            </div>
+            <h3 class="px-6 py-6 text-lg font-semibold">Art</h3>
+          </article>
+        </div>
       </section>
 
       <!-- ===== Discover More NFTs (gap 60، padding 80) ===== -->
