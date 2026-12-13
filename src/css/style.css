@@ -20,10 +20,9 @@ html {
 }
 @media (min-width: 1280px) {
   .container-x {
-    padding-inline: 195px;
+    padding-inline: 115px;
   }
 }
-
 .section-title {
   font-size: 1.75rem;
   font-weight: 600;
