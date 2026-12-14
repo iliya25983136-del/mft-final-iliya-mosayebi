@@ -23,26 +23,34 @@
           <span class="font-mono text-xl font-bold">NFT Marketplace</span>
         </a>
         <nav class="gap-8 md:flex hidden items-center">
-          <a href="/#trending" class="text-sm font-semibold hover:text-primary"
+          <a
+            href="/#trending"
+            class="text-sm font-semibold hover:text-primary transition duration-300"
             >Marketplace</a
           >
-          <a href="/#creators" class="text-sm font-semibold hover:text-primary"
+          <a
+            href="/#creators"
+            class="text-sm font-semibold hover:text-primary transition duration-300"
             >Rankings</a
           >
           <a
             href="/#newsletter"
-            class="text-sm font-semibold hover:text-primary"
+            class="text-sm font-semibold hover:text-primary transition duration-300"
             >Connect a wallet</a
           >
           <a
             href="/signup.html"
-            class="h-15 gap-3 rounded-2xl bg-primary px-8 text-sm font-semibold flex items-center hover:opacity-90"
+            class="h-15 gap-3 rounded-2xl bg-primary px-8 text-sm font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white flex items-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
           >
             <img src="/assets/icons/logo/User.svg" alt="" class="h-4 w-4" />
             Sign Up
           </a>
         </nav>
-        <button id="menu-btn" class="md:hidden" aria-label="Open menu">
+        <button
+          id="menu-btn"
+          class="md:hidden hover:text-primary transition duration-300"
+          aria-label="Open menu"
+        >
           <svg
             class="h-7 w-7"
             fill="none"
@@ -55,12 +63,24 @@
         </button>
       </div>
       <nav id="mobile-menu" class="gap-4 px-5 pb-5 md:hidden hidden flex-col">
-        <a href="/#trending" class="font-semibold">Marketplace</a>
-        <a href="/#creators" class="font-semibold">Rankings</a>
-        <a href="/#newsletter" class="font-semibold">Connect a wallet</a>
+        <a
+          href="/#trending"
+          class="font-semibold hover:text-primary transition duration-300"
+          >Marketplace</a
+        >
+        <a
+          href="/#creators"
+          class="font-semibold hover:text-primary transition duration-300"
+          >Rankings</a
+        >
+        <a
+          href="/#newsletter"
+          class="font-semibold hover:text-primary transition duration-300"
+          >Connect a wallet</a
+        >
         <a
           href="/signup.html"
-          class="rounded-2xl bg-primary px-6 py-3 font-semibold text-center"
+          class="rounded-2xl bg-primary px-6 py-3 font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white text-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
           >Sign Up</a
         >
       </nav>
@@ -70,18 +90,20 @@
       <section
         class="container-x gap-7.5 py-10 lg:flex-row xl:py-20 flex flex-col items-center"
       >
-        <div class="flex-1">
-          <h1 class="text-4xl leading-tight font-semibold xl:text-5xl">
+        <div class="gap-7.5 flex flex-1 flex-col items-start">
+          <h1 class="text-7xl font-semibold leading-none">
             Discover Digital Art &amp; Collect NFTs
           </h1>
-          <p class="mt-5 max-w-md text-lg text-gray-200">
+
+          <p class="max-w-lg text-xl leading-9 capitalize">
             NFT Marketplace UI created with Anima for Figma. Collect, buy and
             sell art from more than 20k NFT artists.
           </p>
+
           <button
             type="button"
             data-target="#trending"
-            class="mt-8 gap-2 rounded-2xl bg-primary px-10 py-4 font-semibold inline-flex items-center hover:opacity-90"
+            class="h-15 w-56 gap-3 rounded-2xl bg-primary font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white flex items-center justify-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
           >
             <img
               src="/public/assets/icons/logo/RocketLaunch.svg"
@@ -90,21 +112,23 @@
             />
             Get Started
           </button>
-          <div class="mt-10 gap-8 flex">
-            <div>
+
+          <div class="flex">
+            <div class="w-45">
               <p class="font-mono text-3xl font-bold">240k+</p>
-              <p>Total Sale</p>
+              <p class="text-xl">Total Sale</p>
             </div>
-            <div>
+            <div class="w-45">
               <p class="font-mono text-3xl font-bold">100k+</p>
-              <p>Auctions</p>
+              <p class="text-xl">Auctions</p>
             </div>
-            <div>
+            <div class="w-45">
               <p class="font-mono text-3xl font-bold">240k+</p>
-              <p>Artists</p>
+              <p class="text-xl">Artists</p>
             </div>
           </div>
         </div>
+
         <div class="rounded-3xl bg-card flex-1 overflow-hidden">
           <img
             src="/public/assets/images/Image Placeholder.png"
@@ -133,7 +157,9 @@
           </p>
         </div>
         <div id="trending-list" class="gap-6 md:grid-cols-3 grid">
-          <article class="flex flex-col">
+          <article
+            class="hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/20 flex flex-col transition duration-300"
+          >
             <img
               src="/public/assets/images/collections/dsgn-animals-1.png"
               alt="DSGN Animals"
@@ -178,7 +204,7 @@
           </div>
           <button
             type="button"
-            class="h-15 gap-2 rounded-2xl border-primary px-12 font-semibold flex items-center border-2"
+            class="h-15 gap-2 rounded-2xl border-primary px-12 font-semibold hover:bg-primary hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-primary flex items-center border-2 transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
           >
             <img
               src="/public/assets/icons/logo/RocketLaunch purple.svg"
@@ -190,7 +216,7 @@
         </div>
         <div id="creators-list" class="gap-7.5 lg:grid-cols-4 grid grid-cols-2">
           <article
-            class="rounded-3xl bg-card px-4 pt-5 pb-6 relative flex flex-col items-center text-center"
+            class="rounded-3xl bg-card px-4 pt-5 pb-6 hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/20 relative flex flex-col items-center text-center transition duration-300"
           >
             <span
               class="top-4 left-4 h-7 w-7 bg-bg font-mono text-sm text-gray-400 absolute flex items-center justify-center rounded-full"
@@ -215,7 +241,9 @@
           id="categories-list"
           class="gap-7.5 sm:grid-cols-2 lg:grid-cols-4 grid"
         >
-          <article class="rounded-2xl bg-card overflow-hidden">
+          <article
+            class="rounded-2xl bg-card hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/20 overflow-hidden transition duration-300"
+          >
             <div class="relative overflow-hidden">
               <img
                 src="assets/images/categories/art.png"
@@ -241,14 +269,16 @@
           </div>
           <button
             type="button"
-            class="h-15 gap-3 rounded-2xl border-primary px-12 font-semibold flex items-center border-2"
+            class="h-15 gap-3 rounded-2xl border-primary px-12 font-semibold hover:bg-primary hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-primary flex items-center border-2 transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
           >
             <img src="/assets/icons/logo/Eye.svg" alt="" class="h-5 w-5" />
             See All
           </button>
         </div>
         <div id="discover-list" class="gap-7.5 md:grid-cols-3 grid">
-          <article class="rounded-2xl bg-card overflow-hidden">
+          <article
+            class="rounded-2xl bg-card hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/20 overflow-hidden transition duration-300"
+          >
             <img
               src="/assets/images/nfts/distant-galaxy.png"
               alt="Distant Galaxy"
@@ -305,7 +335,7 @@
             <h2 class="text-4xl font-semibold md:text-5xl">Magic Mushrooms</h2>
             <button
               type="button"
-              class="h-15 w-50 gap-3 rounded-2xl bg-white font-semibold text-bg flex items-center justify-center"
+              class="h-15 w-50 gap-3 rounded-2xl bg-white font-semibold text-bg hover:bg-primary hover:text-white focus-visible:outline-white flex items-center justify-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
             >
               <img
                 src="/assets/icons/logo/Eye purple.svg"
@@ -346,7 +376,7 @@
         </div>
         <div id="how-list" class="gap-7.5 md:grid-cols-3 grid">
           <article
-            class="gap-7.5 rounded-3xl bg-card p-7.5 flex flex-col items-center text-center"
+            class="gap-7.5 rounded-3xl bg-card p-7.5 hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/20 flex flex-col items-center text-center transition duration-300"
           >
             <img
               src="/assets/images/Info Card Icons/Setup Wallet Icon.png"
@@ -362,7 +392,7 @@
             </div>
           </article>
           <article
-            class="gap-7.5 rounded-3xl bg-card p-7.5 flex flex-col items-center text-center"
+            class="gap-7.5 rounded-3xl bg-card p-7.5 hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/20 flex flex-col items-center text-center transition duration-300"
           >
             <img
               src="/assets/images/Info Card Icons/Create Collection Icon.png"
@@ -378,7 +408,7 @@
             </div>
           </article>
           <article
-            class="gap-7.5 rounded-3xl bg-card p-7.5 flex flex-col items-center text-center"
+            class="gap-7.5 rounded-3xl bg-card p-7.5 hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/20 flex flex-col items-center text-center transition duration-300"
           >
             <img
               src="/assets/images/Info Card Icons/Start Earning Icon.png"
@@ -418,11 +448,11 @@
               <input
                 type="email"
                 placeholder="Enter your email here"
-                class="rounded-3xl bg-white pr-38 pl-5 text-base text-bg md:pr-52 h-full w-full outline-none"
+                class="rounded-3xl bg-white pr-38 pl-5 text-base text-bg md:pr-52 focus:ring-primary h-full w-full outline-none focus:ring-2"
               />
               <button
                 type="submit"
-                class="top-0 right-0 w-38 gap-3 rounded-3xl bg-primary font-semibold md:w-52 absolute flex h-full items-center justify-center"
+                class="top-0 right-0 w-38 gap-3 rounded-3xl bg-primary font-semibold md:w-52 hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white absolute flex h-full items-center justify-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
               >
                 <img
                   src="/assets/icons/logo/EnvelopeSimple.svg"
@@ -479,9 +509,9 @@
           <div>
             <h3 class="font-mono text-2xl font-bold">Explore</h3>
             <ul class="mt-7.5 space-y-5 text-base leading-snug text-gray-300">
-              <li><a href="/#trending">Marketplace</a></li>
-              <li><a href="/#creators">Rankings</a></li>
-              <li><a href="/#newsletter">Connect a wallet</a></li>
+              <li><a href="/#trending" class="LK">Marketplace</a></li>
+              <li><a href="/#creators" class="LK">Rankings</a></li>
+              <li><a href="/#newsletter" class="LK">Connect a wallet</a></li>
             </ul>
           </div>
           <div class="md:col-span-2">
@@ -493,11 +523,11 @@
               <input
                 type="email"
                 placeholder="Enter your email here"
-                class="rounded-3xl bg-white pr-44 pl-5 text-base text-bg h-full w-full outline-none"
+                class="rounded-3xl bg-white pl-5 pr-44 text-base text-bg focus:ring-primary h-full w-full outline-none focus:ring-2"
               />
               <button
                 type="submit"
-                class="top-0 right-0 w-44 rounded-3xl bg-primary font-semibold absolute h-full"
+                class="right-0 top-0 w-44 rounded-3xl bg-primary font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white absolute h-full transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
               >
                 Subscribe
               </button>
@@ -513,7 +543,7 @@
     <button
       id="to-top"
       aria-label="Back to top"
-      class="right-6 bottom-6 h-12 w-12 bg-primary text-xl shadow-lg fixed hidden items-center justify-center rounded-full"
+      class="right-6 bottom-6 h-12 w-12 bg-primary text-xl shadow-lg hover:-translate-y-1 hover:bg-primary-dark fixed hidden items-center justify-center rounded-full transition duration-300"
     >
       ↑
     </button>

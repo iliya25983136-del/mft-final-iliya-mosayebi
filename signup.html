@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="/src/css/style.css" rel="stylesheet" />
   </head>
-  <body class="bg-bg text-white font-sans">
+  <body class="bg-bg font-sans text-white">
     <header id="header" class="top-0 bg-bg/90 backdrop-blur sticky z-50">
       <div
         class="max-w-7xl px-5 py-5 md:px-12.5 mx-auto flex w-full items-center justify-between"
@@ -23,26 +23,34 @@
           <span class="font-mono text-xl font-bold">NFT Marketplace</span>
         </a>
         <nav class="gap-8 md:flex hidden items-center">
-          <a href="/#trending" class="text-sm font-semibold hover:text-primary"
+          <a
+            href="/#trending"
+            class="text-sm font-semibold hover:text-primary transition duration-300"
             >Marketplace</a
           >
-          <a href="/#creators" class="text-sm font-semibold hover:text-primary"
+          <a
+            href="/#creators"
+            class="text-sm font-semibold hover:text-primary transition duration-300"
             >Rankings</a
           >
           <a
             href="/#newsletter"
-            class="text-sm font-semibold hover:text-primary"
+            class="text-sm font-semibold hover:text-primary transition duration-300"
             >Connect a wallet</a
           >
           <a
             href="/signup.html"
-            class="h-15 gap-3 rounded-2xl bg-primary px-8 text-sm font-semibold flex items-center hover:opacity-90"
+            class="h-15 gap-3 rounded-2xl bg-primary px-8 text-sm font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white flex items-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
           >
             <img src="/assets/icons/logo/User.svg" alt="" class="h-4 w-4" />
             Sign Up
           </a>
         </nav>
-        <button id="menu-btn" class="md:hidden" aria-label="Open menu">
+        <button
+          id="menu-btn"
+          class="md:hidden hover:text-primary transition duration-300"
+          aria-label="Open menu"
+        >
           <svg
             class="h-7 w-7"
             fill="none"
@@ -55,12 +63,24 @@
         </button>
       </div>
       <nav id="mobile-menu" class="gap-4 px-5 pb-5 md:hidden hidden flex-col">
-        <a href="/#trending" class="font-semibold">Marketplace</a>
-        <a href="/#creators" class="font-semibold">Rankings</a>
-        <a href="/#newsletter" class="font-semibold">Connect a wallet</a>
+        <a
+          href="/#trending"
+          class="font-semibold hover:text-primary transition duration-300"
+          >Marketplace</a
+        >
+        <a
+          href="/#creators"
+          class="font-semibold hover:text-primary transition duration-300"
+          >Rankings</a
+        >
+        <a
+          href="/#newsletter"
+          class="font-semibold hover:text-primary transition duration-300"
+          >Connect a wallet</a
+        >
         <a
           href="/signup.html"
-          class="rounded-2xl bg-primary px-6 py-3 font-semibold text-center"
+          class="rounded-2xl bg-primary px-6 py-3 font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white text-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
           >Sign Up</a
         >
       </nav>
@@ -91,7 +111,7 @@
                   name="username"
                   type="text"
                   placeholder="Username"
-                  class="bg-white py-3 pl-12 pr-4 text-black w-full rounded-full border-2 border-transparent outline-none"
+                  class="bg-white py-3 pl-12 pr-4 text-black focus:border-primary w-full rounded-full border-2 border-transparent transition outline-none"
                 />
               </div>
               <p class="error mt-1 pl-4 text-sm text-red-400"></p>
@@ -107,7 +127,7 @@
                   name="email"
                   type="email"
                   placeholder="Email Address"
-                  class="bg-white py-3 pl-12 pr-4 text-black w-full rounded-full border-2 border-transparent outline-none"
+                  class="bg-white py-3 pl-12 pr-4 text-black focus:border-primary w-full rounded-full border-2 border-transparent transition outline-none"
                 />
               </div>
               <p class="error mt-1 pl-4 text-sm text-red-400"></p>
@@ -123,7 +143,7 @@
                   name="password"
                   type="password"
                   placeholder="Password"
-                  class="bg-white py-3 pl-12 pr-4 text-black w-full rounded-full border-2 border-transparent outline-none"
+                  class="bg-white py-3 pl-12 pr-4 text-black focus:border-primary w-full rounded-full border-2 border-transparent transition outline-none"
                 />
               </div>
               <p class="error mt-1 pl-4 text-sm text-red-400"></p>
@@ -139,14 +159,14 @@
                   name="confirm"
                   type="password"
                   placeholder="Confirm Password"
-                  class="bg-white py-3 pl-12 pr-4 text-black w-full rounded-full border-2 border-transparent outline-none"
+                  class="bg-white py-3 pl-12 pr-4 text-black focus:border-primary w-full rounded-full border-2 border-transparent transition outline-none"
                 />
               </div>
               <p class="error mt-1 pl-4 text-sm text-red-400"></p>
             </div>
             <button
               type="submit"
-              class="mt-4 bg-primary py-4 font-semibold w-full rounded-full hover:opacity-90"
+              class="mt-4 bg-primary py-4 font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white w-full rounded-full transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
             >
               Create account
             </button>
@@ -198,9 +218,9 @@
           <div>
             <h3 class="font-mono text-2xl font-bold">Explore</h3>
             <ul class="mt-7.5 space-y-5 text-base leading-snug text-gray-300">
-              <li><a href="/#trending">Marketplace</a></li>
-              <li><a href="/#creators">Rankings</a></li>
-              <li><a href="/#newsletter">Connect a wallet</a></li>
+              <li><a href="/#trending" class="LK">Marketplace</a></li>
+              <li><a href="/#creators" class="LK">Rankings</a></li>
+              <li><a href="/#newsletter" class="LK">Connect a wallet</a></li>
             </ul>
           </div>
           <div class="md:col-span-2">
@@ -212,11 +232,11 @@
               <input
                 type="email"
                 placeholder="Enter your email here"
-                class="rounded-3xl bg-white pl-5 pr-44 text-base text-bg h-full w-full outline-none"
+                class="rounded-3xl bg-white pl-5 pr-44 text-base text-bg focus:ring-primary h-full w-full outline-none focus:ring-2"
               />
               <button
                 type="submit"
-                class="right-0 top-0 w-44 rounded-3xl bg-primary font-semibold absolute h-full"
+                class="right-0 top-0 w-44 rounded-3xl bg-primary font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white absolute h-full transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
               >
                 Subscribe
               </button>
@@ -232,7 +252,7 @@
     <button
       id="to-top"
       aria-label="Back to top"
-      class="bottom-6 right-6 h-12 w-12 bg-primary text-xl shadow-lg fixed hidden items-center justify-center rounded-full"
+      class="right-6 bottom-6 h-12 w-12 bg-primary text-xl shadow-lg hover:-translate-y-1 hover:bg-primary-dark fixed hidden items-center justify-center rounded-full transition duration-300"
     >
       ↑
     </button>

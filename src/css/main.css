@@ -6,6 +6,11 @@
   --color-primary: #a259ff;
   --color-bg: #2b2b2b;
   --color-card: #3b3b3b;
+  --color-primary-dark: #7c3aed;
+}
+
+button {
+  cursor: pointer;
 }
 
 html {
