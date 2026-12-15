@@ -5,9 +5,9 @@
       "name": "DSGN Animals",
       "total_items": 1025,
       "images": [
-        "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/collections/dsgn-animals-1.png?raw=true",
-        "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/collections/dsgn-animals-2.png?raw=true",
-        "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/collections/dsgn-animals-3.png?raw=true"
+        "/assets/images/collections/dsgn-animals-1.png",
+        "/assets/images/collections/dsgn-animals-2.png",
+        "/assets/images/collections/dsgn-animals-3.png"
       ],
       "creator_id": 6
     },
@@ -16,9 +16,9 @@
       "name": "Magic Mushrooms",
       "total_items": 1422,
       "images": [
-        "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/collections/magic-mushrooms-1.png?raw=true",
-        "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/collections/magic-mushrooms-2.png?raw=true",
-        "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/collections/magic-mushrooms-3.png?raw=true"
+        "/assets/images/collections/magic-mushrooms-1.png",
+        "/assets/images/collections/magic-mushrooms-2.png",
+        "/assets/images/collections/magic-mushrooms-3.png"
       ],
       "creator_id": 7
     },
@@ -27,9 +27,9 @@
       "name": "Disco Machines",
       "total_items": 1605,
       "images": [
-        "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/collections/disco-machines-1.png?raw=true",
-        "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/collections/disco-machines-2.png?raw=true",
-        "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/collections/disco-machines-3.png?raw=true"
+        "/assets/images/collections/disco-machines-1.png",
+        "/assets/images/collections/disco-machines-2.png",
+        "/assets/images/collections/disco-machines-3.png"
       ],
       "creator_id": 8
     }
@@ -39,84 +39,84 @@
     {
       "id": 1,
       "name": "Keepitreal",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/creators/keepitreal.png?raw=true",
+      "image": "/assets/images/creators/keepitreal.png",
       "total_sales": 34.53,
       "currency": "ETH"
     },
     {
       "id": 2,
       "name": "DigiLab",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/creators/digilab.png?raw=true",
+      "image": "/assets/images/creators/digilab.png",
       "total_sales": 42.17,
       "currency": "ETH"
     },
     {
       "id": 3,
       "name": "GravityOne",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/creators/gravityone.png?raw=true",
+      "image": "/assets/images/creators/gravityone.png",
       "total_sales": 28.94,
       "currency": "ETH"
     },
     {
       "id": 4,
       "name": "Juanie",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/creators/juanie.png?raw=true",
+      "image": "/assets/images/creators/juanie.png",
       "total_sales": 51.63,
       "currency": "ETH"
     },
     {
       "id": 5,
       "name": "BlueWhale",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/creators/bluewhale.png?raw=true",
+      "image": "/assets/images/creators/bluewhale.png",
       "total_sales": 19.85,
       "currency": "ETH"
     },
     {
       "id": 6,
       "name": "Mr Fox",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/creators/mrfox.png?raw=true",
+      "image": "/assets/images/creators/mrfox.png",
       "total_sales": 47.32,
       "currency": "ETH"
     },
     {
       "id": 7,
       "name": "Shroomie",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/creators/shroomie.png?raw=true",
+      "image": "/assets/images/creators/shroomie.png",
       "total_sales": 63.71,
       "currency": "ETH"
     },
     {
       "id": 8,
       "name": "Robotica",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/creators/robotica.png?raw=true",
+      "image": "/assets/images/creators/robotica.png",
       "total_sales": 15.49,
       "currency": "ETH"
     },
     {
       "id": 9,
       "name": "RustyRobot",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/creators/rustyrobot.png?raw=true",
+      "image": "/assets/images/creators/rustyrobot.png",
       "total_sales": 38.56,
       "currency": "ETH"
     },
     {
       "id": 10,
       "name": "Animakid",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/creators/animakid.png?raw=true",
+      "image": "/assets/images/creators/animakid.png",
       "total_sales": 72.14,
       "currency": "ETH"
     },
     {
       "id": 11,
       "name": "Dotgu",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/creators/dotgu.png?raw=true",
+      "image": "/assets/images/creators/dotgu.png",
       "total_sales": 24.68,
       "currency": "ETH"
     },
     {
       "id": 12,
       "name": "Ghiblier",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/creators/ghiblier.png?raw=true",
+      "image": "/assets/images/creators/ghiblier.png",
       "total_sales": 56.92,
       "currency": "ETH"
     }
@@ -126,50 +126,50 @@
     {
       "id": 1,
       "name": "Art",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/categories/art.png?raw=true",
-      "icon": "https://raw.githubusercontent.com/mmhz23/mft-final/refs/heads/main/public/assets/icons/categories/art.svg"
+      "image": "/assets/images/categories/art.png",
+      "icon": "/assets/icons/categories/art.svg"
     },
     {
       "id": 2,
       "name": "Collectibles",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/categories/collectibles.png?raw=true",
-      "icon": "https://raw.githubusercontent.com/mmhz23/mft-final/refs/heads/main/public/assets/icons/categories/collectibles.svg"
+      "image": "/assets/images/categories/collectibles.png",
+      "icon": "/assets/icons/categories/collectibles.svg"
     },
     {
       "id": 3,
       "name": "Music",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/categories/music.png?raw=true",
-      "icon": "https://raw.githubusercontent.com/mmhz23/mft-final/refs/heads/main/public/assets/icons/categories/music.svg"
+      "image": "/assets/images/categories/music.png",
+      "icon": "/assets/icons/categories/music.svg"
     },
     {
       "id": 4,
       "name": "Photography",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/categories/photography.png?raw=true",
-      "icon": "https://raw.githubusercontent.com/mmhz23/mft-final/refs/heads/main/public/assets/icons/categories/photography.svg"
+      "image": "/assets/images/categories/photography.png",
+      "icon": "/assets/icons/categories/photography.svg"
     },
     {
       "id": 5,
       "name": "Video",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/categories/video.png?raw=true",
-      "icon": "https://raw.githubusercontent.com/mmhz23/mft-final/refs/heads/main/public/assets/icons/categories/video.svg"
+      "image": "/assets/images/categories/video.png",
+      "icon": "/assets/icons/categories/video.svg"
     },
     {
       "id": 6,
       "name": "Utility",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/categories/utility.png?raw=true",
-      "icon": "https://raw.githubusercontent.com/mmhz23/mft-final/refs/heads/main/public/assets/icons/categories/utility.svg"
+      "image": "/assets/images/categories/utility.png",
+      "icon": "/assets/icons/categories/utility.svg"
     },
     {
       "id": 7,
       "name": "Sport",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/categories/sport.png?raw=true",
-      "icon": "https://raw.githubusercontent.com/mmhz23/mft-final/refs/heads/main/public/assets/icons/categories/sport.svg"
+      "image": "/assets/images/categories/sport.png",
+      "icon": "/assets/icons/categories/sport.svg"
     },
     {
       "id": 8,
       "name": "Virtual Worlds",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/categories/virtual-worlds.png?raw=true",
-      "icon": "https://raw.githubusercontent.com/mmhz23/mft-final/refs/heads/main/public/assets/icons/categories/virtual-worlds.svg"
+      "image": "/assets/images/categories/virtual-worlds.png",
+      "icon": "/assets/icons/categories/virtual-worlds.svg"
     }
   ],
 
@@ -177,7 +177,7 @@
     {
       "id": 1,
       "name": "Distant Galaxy",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/nfts/distant-galaxy.png?raw=true",
+      "image": "/assets/images/nfts/distant-galaxy.png",
       "creator_id": 3,
       "price": {
         "amount": 1.63,
@@ -191,7 +191,7 @@
     {
       "id": 2,
       "name": "Life On Edena",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/nfts/life-on-edena.png?raw=true",
+      "image": "/assets/images/nfts/life-on-edena.png",
       "creator_id": 5,
       "price": {
         "amount": 2.45,
@@ -205,7 +205,7 @@
     {
       "id": 3,
       "name": "AstroFiction",
-      "image": "https://github.com/mmhz23/mft-final/blob/main/public/assets/images/nfts/astro-fiction.png?raw=true",
+      "image": "/assets/images/nfts/astro-fiction.png",
       "creator_id": 11,
       "price": {
         "amount": 3.1,
@@ -215,6 +215,24 @@
         "amount": 1.25,
         "currency": "wETH"
       }
+    }
+  ],
+
+  "how": [
+    {
+      "title": "Setup Your Wallet",
+      "image": "/assets/images/Info Card Icons/Setup Wallet Icon.png",
+      "text": "Set up your wallet of choice. Connect it to the Animarket by clicking the wallet icon in the top right corner."
+    },
+    {
+      "title": "Create Collection",
+      "image": "/assets/images/Info Card Icons/Create Collection Icon.png",
+      "text": "Upload your work and setup your collection. Add a description, social links and floor price."
+    },
+    {
+      "title": "Start Earning",
+      "image": "/assets/images/Info Card Icons/Start Earning Icon.png",
+      "text": "Choose between auctions and fixed-price listings. Start earning by selling your NFTs or trading others."
     }
   ]
 }

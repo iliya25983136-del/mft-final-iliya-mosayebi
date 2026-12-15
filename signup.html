@@ -3,10 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NFT Marketplace</title>
-    <link rel="icon" href="/assets/icons/logo.svg" />
+    <title>NFT Marketplace - Sign Up</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/logo/Storefront.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link href="/src/css/style.css" rel="stylesheet" />
   </head>
   <body class="bg-bg font-sans text-white">
@@ -16,7 +20,7 @@
       >
         <a href="/" class="gap-3 flex items-center">
           <img
-            src="/public/assets/icons/logo/Storefront.svg"
+            src="/assets/icons/logo/Storefront.svg"
             alt=""
             class="h-6 w-6"
           />
@@ -88,7 +92,7 @@
 
     <main class="md:grid-cols-2 grid">
       <img
-        src="/public/assets/images/Image Placeholder.png"
+        src="/assets/images/Image Placeholder.png"
         alt="Two astronauts and a spaceship"
         class="md:block hidden h-full w-full object-cover"
       />
@@ -103,7 +107,7 @@
             <div>
               <div class="relative">
                 <img
-                  src="/public/assets/icons/logo/User.svg"
+                  src="/assets/icons/logo/User.svg"
                   alt=""
                   class="left-4 h-5 w-5 absolute top-1/2 -translate-y-1/2"
                 />
@@ -119,7 +123,7 @@
             <div>
               <div class="relative">
                 <img
-                  src="/assets/icons/mail.svg"
+                  src="/assets/icons/logo/EnvelopeSimple.svg"
                   alt=""
                   class="left-4 h-5 w-5 absolute top-1/2 -translate-y-1/2"
                 />
@@ -135,7 +139,7 @@
             <div>
               <div class="relative">
                 <img
-                  src="/assets/icons/lock.svg"
+                  src="/assets/icons/logo/LockKey.svg"
                   alt=""
                   class="left-4 h-5 w-5 absolute top-1/2 -translate-y-1/2"
                 />
@@ -166,11 +170,11 @@
             </div>
             <button
               type="submit"
-              class="mt-4 bg-primary py-4 font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white w-full rounded-full transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
+              class="mt-4 bg-primary py-4 font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white w-full rounded-full transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95 disabled:cursor-not-allowed disabled:opacity-60"
             >
               Create account
             </button>
-            <p id="form-message" class="text-sm text-center"></p>
+            <p id="form-message" class="text-sm text-center" aria-live="polite"></p>
           </form>
         </div>
       </section>

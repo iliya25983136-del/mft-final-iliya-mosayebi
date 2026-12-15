@@ -8,7 +8,7 @@ menuBtn.addEventListener("click", () => {
   mobileMenu.classList.toggle("flex");
 });
 
-const scorllToSection = (selector) => {
+const scrollToSection = (selector) => {
   const target = document.querySelector(selector);
   if (!target) return false;
 
@@ -21,7 +21,7 @@ const scorllToSection = (selector) => {
 document.querySelectorAll('a[href*="#"]').forEach((link) => {
   link.addEventListener("click", (e) => {
     if (!link.hash || link.pathname !== window.location.pathname) return;
-    if (scorllToSection(link.hash)) {
+    if (scrollToSection(link.hash)) {
       e.preventDefault();
       mobileMenu.classList.add("hidden");
       mobileMenu.classList.remove("flex");
