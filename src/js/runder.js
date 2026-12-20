@@ -1,3 +1,10 @@
+const selcTor = (sel) => document.querySelector(sel);
+
+const render = (selector, html) => {
+  const box = selcTor(selector);
+  if (box) box.innerHTML = html;
+};
+
 async function init() {
   try {
     const res = await fetch("/assets/data/data.json");
@@ -31,13 +38,6 @@ async function init() {
     console.error("Could not load data.json", err);
   }
 }
-
-const selcTor = (sel) => document.querySelector(sel);
-
-const render = (selector, html) => {
-  const box = selcTor(selector);
-  if (box) box.innerHTML = html;
-};
 
 const renderTrending = (collection, creatorsById) => {
   const creator = creatorsById.get(collection.creator_id);
