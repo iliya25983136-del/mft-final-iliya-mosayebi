@@ -1,16 +1,48 @@
-const $ = (sel) => document.querySelector(sel);
+async function init() {
+  try {
+    const res = await fetch("/assets/data/data.json");
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+
+    const creators = data.creators ?? [];
+    const creatorsById = new Map(
+      creators.map((creator) => [creator.id, creator]),
+    );
+
+    render(
+      "#trending-list",
+      (data.collections ?? [])
+        .map((collection) => renderTrending(collection, creatorsById))
+        .join(""),
+    );
+    render("#creators-list", creators.map(renderCreator).join(""));
+    render(
+      "#categories-list",
+      (data.categories ?? []).map(renderCategory).join(""),
+    );
+    render(
+      "#discover-list",
+      (data.nfts ?? [])
+        .map((nft) => renderDiscover(nft, creatorsById))
+        .join(""),
+    );
+    render("#how-list", (data.how ?? []).map(renderHow).join(""));
+  } catch (err) {
+    console.error("Could not load data.json", err);
+  }
+}
+
+const selcTor = (sel) => document.querySelector(sel);
 
 const render = (selector, html) => {
-  const box = $(selector);
+  const box = selcTor(selector);
   if (box) box.innerHTML = html;
 };
 
 const renderTrending = (collection, creatorsById) => {
   const creator = creatorsById.get(collection.creator_id);
   const [cover, ...thumbs] = collection.images;
-
-  return `
-    <article class="hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/20 flex flex-col transition duration-300">
+  return `<article class="hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/20 flex flex-col transition duration-300">
       <img src="${cover}" alt="${collection.name}" class="rounded-2xl aspect-square w-full object-cover" />
       <div class="mt-3 gap-3 flex">
         ${thumbs
@@ -83,35 +115,4 @@ const renderHow = (step) => `
     </div>
   </article>`;
 
-async function init() {
-  try {
-    const res = await fetch("/assets/data/data.json");
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
-
-    const creators = data.creators ?? [];
-    const creatorsById = new Map(creators.map((creator) => [creator.id, creator]));
-
-    render(
-      "#trending-list",
-      (data.collections ?? [])
-        .map((collection) => renderTrending(collection, creatorsById))
-        .join(""),
-    );
-    render("#creators-list", creators.map(renderCreator).join(""));
-    render(
-      "#categories-list",
-      (data.categories ?? []).map(renderCategory).join(""),
-    );
-    render(
-      "#discover-list",
-      (data.nfts ?? [])
-        .map((nft) => renderDiscover(nft, creatorsById))
-        .join(""),
-    );
-    render("#how-list", (data.how ?? []).map(renderHow).join(""));
-  } catch (err) {
-    console.error("Could not load data.json", err);
-  }
-}
 init();
