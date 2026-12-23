@@ -21,19 +21,48 @@ html {
   width: 100%;
   max-width: 1280px;
   margin-inline: auto;
-  padding-inline: 1.25rem;
+  padding-inline: 1.875rem;
+}
+@media (min-width: 768px) {
+  .container-x {
+    padding-inline: 4rem;
+  }
 }
 @media (min-width: 1280px) {
   .container-x {
     padding-inline: 115px;
   }
 }
+
 .section-title {
   font-size: 1.75rem;
   font-weight: 600;
 }
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   .section-title {
     font-size: 2.375rem;
+  }
+}
+
+/* Responsive card counts matching the tablet / mobile designs */
+@media (max-width: 1023px) {
+  #trending-list > :nth-child(n + 3) {
+    display: none;
+  }
+  #creators-list > :nth-child(n + 7) {
+    display: none;
+  }
+}
+@media (max-width: 767px) {
+  #trending-list > :nth-child(n + 2) {
+    display: none;
+  }
+  #creators-list > :nth-child(n + 6) {
+    display: none;
+  }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  #discover-list > :nth-child(n + 3) {
+    display: none;
   }
 }

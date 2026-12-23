@@ -16,17 +16,19 @@
   <body class="bg-bg font-sans text-white">
     <header id="header" class="top-0 bg-bg/90 backdrop-blur sticky z-50">
       <div
-        class="max-w-7xl px-5 py-5 md:px-12.5 mx-auto flex w-full items-center justify-between"
+        class="max-w-7xl px-8 py-3.5 md:px-10 md:py-4 lg:px-12.5 lg:py-5 mx-auto flex w-full items-center justify-between"
       >
-        <a href="/" class="gap-3 flex items-center">
+        <a href="/" class="gap-2.5 lg:gap-3 flex items-center">
           <img
             src="/assets/icons/logo/Storefront.svg"
             alt=""
-            class="h-6 w-6"
+            class="h-5 w-5 lg:h-6 lg:w-6"
           />
-          <span class="font-mono text-xl font-bold">NFT Marketplace</span>
+          <span class="font-mono text-lg font-bold lg:text-xl"
+            >NFT Marketplace</span
+          >
         </a>
-        <nav class="gap-8 md:flex hidden items-center">
+        <nav class="gap-8 lg:flex hidden items-center">
           <a
             href="/#trending"
             class="text-sm font-semibold hover:text-primary transition duration-300"
@@ -52,7 +54,7 @@
         </nav>
         <button
           id="menu-btn"
-          class="md:hidden hover:text-primary transition duration-300"
+          class="lg:hidden hover:text-primary transition duration-300"
           aria-label="Open menu"
         >
           <svg
@@ -66,7 +68,10 @@
           </svg>
         </button>
       </div>
-      <nav id="mobile-menu" class="gap-4 px-5 pb-5 md:hidden hidden flex-col">
+      <nav
+        id="mobile-menu"
+        class="gap-4 px-8 pb-5 md:px-10 lg:hidden hidden flex-col"
+      >
         <a
           href="/#trending"
           class="font-semibold hover:text-primary transition duration-300"
@@ -90,20 +95,22 @@
       </nav>
     </header>
 
-    <main class="md:grid-cols-2 grid">
+    <main class="grid grid-cols-1 md:grid-cols-[47.5%_1fr] lg:grid-cols-2">
       <img
         src="/assets/images/Image Placeholder.png"
         alt="Two astronauts and a spaceship"
-        class="md:block hidden h-full w-full object-cover"
+        class="h-60 w-full object-cover md:h-full"
       />
-      <section class="px-5 py-12 md:px-16 flex items-center">
+      <section
+        class="px-[30px] pt-8 pb-10 flex items-center md:px-8 md:py-16 lg:px-16 lg:py-12"
+      >
         <div class="max-w-md w-full">
-          <h1 class="text-4xl font-semibold md:text-5xl">Create Account</h1>
-          <p class="mt-5 text-xl">
-            Welcome! Enter your details and start creating, collecting and
+          <h1 class="text-4xl font-semibold lg:text-5xl">Create Account</h1>
+          <p class="mt-5 text-base leading-relaxed lg:text-xl">
+            Welcome! enter your details and start creating, collecting and
             selling NFTs.
           </p>
-          <form id="signup-form" novalidate class="mt-10 space-y-4">
+          <form id="signup-form" novalidate class="mt-8 space-y-4 md:mt-10">
             <div>
               <div class="relative">
                 <img
@@ -170,7 +177,7 @@
             </div>
             <button
               type="submit"
-              class="mt-4 bg-primary py-4 font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white w-full rounded-full transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95 disabled:cursor-not-allowed disabled:opacity-60"
+              class="mt-4 bg-primary font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white h-12 w-full rounded-full flex items-center justify-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95 disabled:cursor-not-allowed disabled:opacity-60 lg:h-14"
             >
               Create account
             </button>
@@ -182,17 +189,21 @@
 
     <footer class="bg-card">
       <div class="container-x gap-7.5 py-10 flex flex-col">
-        <div class="gap-10 md:grid-cols-4 md:gap-7.5 md:px-8 grid">
+        <div class="gap-10 lg:grid-cols-4 lg:gap-7.5 lg:px-8 grid grid-cols-1">
           <div>
-            <a href="/" class="gap-3 flex items-center">
+            <a href="/" class="gap-2.5 lg:gap-3 flex items-center">
               <img
                 src="/assets/icons/logo/Storefront.svg"
                 alt=""
-                class="h-7 w-7"
+                class="h-6 w-6 lg:h-7 lg:w-7"
               />
-              <span class="font-mono text-2xl font-bold">NFT Marketplace</span>
+              <span class="font-mono text-xl font-bold lg:text-2xl"
+                >NFT Marketplace</span
+              >
             </a>
-            <p class="mt-7.5 max-w-60 text-base leading-snug text-gray-300">
+            <p
+              class="mt-6 max-w-75 text-base leading-snug text-gray-300 md:mt-7.5 md:max-w-md lg:mt-7.5 lg:max-w-60"
+            >
               NFT marketplace UI created with Anima for Figma.
             </p>
             <p class="mt-5 text-base text-gray-300">Join our community</p>
@@ -200,48 +211,57 @@
               <img
                 src="/assets/icons/logo/DiscordLogo.svg"
                 alt="Discord"
-                class="h-7.5 w-7.5"
+                class="h-6 w-6 lg:h-7.5 lg:w-7.5"
               />
               <img
                 src="/assets/icons/logo/YoutubeLogo.svg"
                 alt="YouTube"
-                class="h-7.5 w-7.5"
+                class="h-6 w-6 lg:h-7.5 lg:w-7.5"
               />
               <img
                 src="/assets/icons/logo/TwitterLogo.svg"
                 alt="Twitter"
-                class="h-7.5 w-7.5"
+                class="h-6 w-6 lg:h-7.5 lg:w-7.5"
               />
               <img
                 src="/assets/icons/logo/InstagramLogo.svg"
                 alt="Instagram"
-                class="h-7.5 w-7.5"
+                class="h-6 w-6 lg:h-7.5 lg:w-7.5"
               />
             </div>
           </div>
           <div>
             <h3 class="font-mono text-2xl font-bold">Explore</h3>
-            <ul class="mt-7.5 space-y-5 text-base leading-snug text-gray-300">
+            <ul
+              class="mt-7.5 space-y-5 text-base leading-snug text-gray-300 md:space-y-3.5 lg:space-y-5"
+            >
               <li><a href="/#trending" class="LK">Marketplace</a></li>
               <li><a href="/#creators" class="LK">Rankings</a></li>
               <li><a href="/#newsletter" class="LK">Connect a wallet</a></li>
             </ul>
           </div>
-          <div class="md:col-span-2">
+          <div class="lg:col-span-2">
             <h3 class="font-mono text-2xl font-bold">Join Our Weekly Digest</h3>
-            <p class="mt-7.5 max-w-75 text-base leading-snug text-gray-300">
+            <p
+              class="mt-7.5 max-w-75 text-base leading-snug text-gray-300 md:max-w-lg lg:max-w-75"
+            >
               Get exclusive promotions &amp; updates straight to your inbox.
             </p>
-            <form class="mt-5 h-15 relative">
+            <form class="mt-5 md:relative md:max-w-sm lg:max-w-none">
               <input
                 type="email"
                 placeholder="Enter your email here"
-                class="rounded-3xl bg-white pl-5 pr-44 text-base text-bg focus:ring-primary h-full w-full outline-none focus:ring-2"
+                class="rounded-3xl bg-white pl-5 text-base text-bg focus:ring-primary h-12 w-full pr-5 outline-none focus:ring-2 md:h-13 md:pr-44 lg:h-15"
               />
               <button
                 type="submit"
-                class="right-0 top-0 w-44 rounded-3xl bg-primary font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white absolute h-full transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
+                class="mt-4 rounded-3xl bg-primary font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white h-12 w-full gap-3 flex items-center justify-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95 md:top-0 md:right-0 md:mt-0 md:h-13 md:w-40 md:absolute lg:h-15 lg:w-44"
               >
+                <img
+                  src="/assets/icons/logo/EnvelopeSimple.svg"
+                  alt=""
+                  class="h-5 w-5 md:hidden"
+                />
                 Subscribe
               </button>
             </form>

@@ -20,13 +20,19 @@
   <body class="bg-bg font-sans text-white">
     <header id="header" class="top-0 bg-bg/90 backdrop-blur sticky z-50">
       <div
-        class="max-w-7xl px-5 py-5 md:px-12.5 mx-auto flex w-full items-center justify-between"
+        class="max-w-7xl px-8 py-3.5 md:px-10 md:py-4 lg:px-12.5 lg:py-5 mx-auto flex w-full items-center justify-between"
       >
-        <a href="/" class="gap-3 flex items-center">
-          <img src="/assets/icons/logo/Storefront.svg" alt="" class="h-6 w-6" />
-          <span class="font-mono text-xl font-bold">NFT Marketplace</span>
+        <a href="/" class="gap-2.5 lg:gap-3 flex items-center">
+          <img
+            src="/assets/icons/logo/Storefront.svg"
+            alt=""
+            class="h-5 w-5 lg:h-6 lg:w-6"
+          />
+          <span class="font-mono text-lg font-bold lg:text-xl"
+            >NFT Marketplace</span
+          >
         </a>
-        <nav class="gap-8 md:flex hidden items-center">
+        <nav class="gap-8 lg:flex hidden items-center">
           <a
             href="/#trending"
             class="text-sm font-semibold hover:text-primary transition duration-300"
@@ -52,7 +58,7 @@
         </nav>
         <button
           id="menu-btn"
-          class="md:hidden hover:text-primary transition duration-300"
+          class="lg:hidden hover:text-primary transition duration-300"
           aria-label="Open menu"
         >
           <svg
@@ -66,7 +72,10 @@
           </svg>
         </button>
       </div>
-      <nav id="mobile-menu" class="gap-4 px-5 pb-5 md:hidden hidden flex-col">
+      <nav
+        id="mobile-menu"
+        class="gap-4 px-8 pb-5 md:px-10 lg:hidden hidden flex-col"
+      >
         <a
           href="/#trending"
           class="font-semibold hover:text-primary transition duration-300"
@@ -92,14 +101,20 @@
 
     <main>
       <section
-        class="container-x gap-7.5 py-10 lg:flex-row xl:py-20 flex flex-col items-center"
+        class="container-x grid grid-cols-1 pt-10 pb-10 md:grid-cols-[1fr_1.04fr] md:items-start md:gap-x-9 md:pt-16 md:pb-16 lg:grid-cols-2 lg:items-center lg:gap-x-7.5 lg:pt-10 lg:pb-10 xl:py-20"
       >
-        <div class="gap-7.5 flex flex-1 flex-col items-start">
-          <h1 class="text-7xl font-semibold leading-none">
+        <div
+          class="contents md:flex md:flex-col md:items-start md:gap-6 lg:gap-7.5"
+        >
+          <h1
+            class="order-1 text-4xl leading-[1.1] font-semibold md:text-[2.5rem] lg:text-7xl lg:leading-none"
+          >
             Discover Digital Art &amp; Collect NFTs
           </h1>
 
-          <p class="max-w-lg text-xl leading-9 capitalize">
+          <p
+            class="order-2 mt-4 max-w-lg text-base leading-snug md:mt-0 lg:text-xl lg:leading-9"
+          >
             NFT Marketplace UI created with Anima for Figma. Collect, buy and
             sell art from more than 20k NFT artists.
           </p>
@@ -107,7 +122,7 @@
           <button
             type="button"
             data-target="#trending"
-            class="h-15 w-56 gap-3 rounded-2xl bg-primary font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white flex items-center justify-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
+            class="order-4 mt-10 h-15 w-full gap-3 rounded-2xl bg-primary font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white flex items-center justify-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95 md:order-none md:mt-0 md:h-14 md:w-52 lg:h-15 lg:w-56"
           >
             <img
               src="/assets/icons/logo/RocketLaunch.svg"
@@ -117,27 +132,31 @@
             Get Started
           </button>
 
-          <div class="flex">
-            <div class="w-45">
-              <p class="font-mono text-3xl font-bold">240k+</p>
-              <p class="text-xl">Total Sale</p>
+          <div
+            class="order-5 mt-10 grid w-full grid-cols-3 gap-2 md:order-none md:mt-0 lg:flex lg:w-auto lg:gap-0"
+          >
+            <div class="lg:w-45">
+              <p class="font-mono text-2xl font-bold lg:text-3xl">240k+</p>
+              <p class="text-sm lg:text-xl">Total Sale</p>
             </div>
-            <div class="w-45">
-              <p class="font-mono text-3xl font-bold">100k+</p>
-              <p class="text-xl">Auctions</p>
+            <div class="lg:w-45">
+              <p class="font-mono text-2xl font-bold lg:text-3xl">100k+</p>
+              <p class="text-sm lg:text-xl">Auctions</p>
             </div>
-            <div class="w-45">
-              <p class="font-mono text-3xl font-bold">240k+</p>
-              <p class="text-xl">Artists</p>
+            <div class="lg:w-45">
+              <p class="font-mono text-2xl font-bold lg:text-3xl">240k+</p>
+              <p class="text-sm lg:text-xl">Artists</p>
             </div>
           </div>
         </div>
 
-        <div class="rounded-3xl bg-card flex-1 overflow-hidden">
+        <div
+          class="order-3 mt-10 overflow-hidden rounded-3xl bg-card md:order-none md:mt-0"
+        >
           <img
             src="/assets/images/Image Placeholder.png"
             alt="Space Walking"
-            class="aspect-square w-full object-cover"
+            class="aspect-[16/9] w-full object-cover md:aspect-[3/2] lg:aspect-square"
           />
           <div class="p-5">
             <h3 class="text-xl font-semibold">Space Walking</h3>
@@ -153,14 +172,20 @@
         </div>
       </section>
 
-      <section id="trending" class="container-x gap-15 py-20 flex flex-col">
+      <section
+        id="trending"
+        class="container-x gap-8 py-10 md:gap-6 lg:gap-15 lg:py-20 flex flex-col"
+      >
         <div>
           <h2 class="section-title">Trending Collection</h2>
-          <p class="mt-2 text-lg">
+          <p class="mt-2 text-base md:text-lg">
             Checkout our weekly updated trending collection.
           </p>
         </div>
-        <div id="trending-list" class="gap-6 md:grid-cols-3 grid">
+        <div
+          id="trending-list"
+          class="gap-6 md:grid-cols-2 lg:grid-cols-3 grid grid-cols-1"
+        >
           <article
             class="hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/20 flex flex-col transition duration-300"
           >
@@ -198,17 +223,22 @@
         </div>
       </section>
 
-      <section id="creators" class="container-x gap-15 py-20 flex flex-col">
-        <div class="gap-4 flex flex-wrap items-end justify-between">
-          <div>
+      <section
+        id="creators"
+        class="container-x gap-8 py-10 md:gap-8 lg:gap-15 lg:py-20 flex flex-col"
+      >
+        <div
+          class="contents md:flex md:flex-wrap md:items-end md:justify-between md:gap-4"
+        >
+          <div class="order-1">
             <h2 class="section-title">Top Creators</h2>
-            <p class="mt-2 text-lg">
+            <p class="mt-2 text-base md:text-lg">
               Checkout top rated creators on the NFT marketplace.
             </p>
           </div>
           <button
             type="button"
-            class="h-15 gap-2 rounded-2xl border-primary px-12 font-semibold hover:bg-primary hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-primary flex items-center border-2 transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
+            class="order-3 mt-2 h-14 w-full gap-2 rounded-2xl border-primary px-12 font-semibold hover:bg-primary hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-primary flex items-center justify-center border-2 transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95 md:order-none md:mt-0 md:h-15 md:w-auto"
           >
             <img
               src="/assets/icons/logo/RocketLaunch purple.svg"
@@ -218,7 +248,10 @@
             View Rankings
           </button>
         </div>
-        <div id="creators-list" class="gap-7.5 lg:grid-cols-4 grid grid-cols-2">
+        <div
+          id="creators-list"
+          class="order-2 gap-5 md:grid-cols-2 md:gap-6 lg:grid-cols-4 lg:gap-7.5 grid grid-cols-1"
+        >
           <article
             class="rounded-3xl bg-card px-4 pt-5 pb-6 hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/20 relative flex flex-col items-center text-center transition duration-300"
           >
@@ -239,11 +272,14 @@
         </div>
       </section>
 
-      <section id="categories" class="container-x gap-15 py-20 flex flex-col">
+      <section
+        id="categories"
+        class="container-x gap-8 py-10 md:gap-8 lg:gap-15 lg:py-20 flex flex-col"
+      >
         <h2 class="section-title">Browse Categories</h2>
         <div
           id="categories-list"
-          class="gap-7.5 sm:grid-cols-2 lg:grid-cols-4 grid"
+          class="gap-4 md:grid-cols-4 md:gap-7.5 grid grid-cols-2"
         >
           <article
             class="rounded-2xl bg-card hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/20 overflow-hidden transition duration-300"
@@ -265,21 +301,29 @@
         </div>
       </section>
 
-      <section id="discover" class="container-x gap-15 py-20 flex flex-col">
-        <div class="gap-4 flex flex-wrap items-end justify-between">
-          <div>
+      <section
+        id="discover"
+        class="container-x gap-8 py-10 md:gap-8 lg:gap-15 lg:py-20 flex flex-col"
+      >
+        <div
+          class="contents md:flex md:flex-wrap md:items-end md:justify-between md:gap-4"
+        >
+          <div class="order-1">
             <h2 class="section-title">Discover More NFTs</h2>
-            <p class="mt-2 text-lg">Explore new trending NFTs</p>
+            <p class="mt-2 text-base md:text-lg">Explore new trending NFTs</p>
           </div>
           <button
             type="button"
-            class="h-15 gap-3 rounded-2xl border-primary px-12 font-semibold hover:bg-primary hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-primary flex items-center border-2 transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
+            class="order-3 mt-2 h-14 w-full gap-3 rounded-2xl border-primary px-12 font-semibold hover:bg-primary hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-primary flex items-center justify-center border-2 transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95 md:order-none md:mt-0 md:h-15 md:w-auto"
           >
             <img src="/assets/icons/logo/Eye.svg" alt="" class="h-5 w-5" />
             See All
           </button>
         </div>
-        <div id="discover-list" class="gap-7.5 md:grid-cols-3 grid">
+        <div
+          id="discover-list"
+          class="order-2 gap-7.5 md:grid-cols-2 md:gap-6 lg:grid-cols-3 lg:gap-7.5 grid grid-cols-1"
+        >
           <article
             class="rounded-2xl bg-card hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/20 overflow-hidden transition duration-300"
           >
@@ -314,7 +358,7 @@
       </section>
 
       <section
-        class="h-118 md:h-160 relative flex w-full items-end bg-cover bg-center"
+        class="h-150 md:h-160 relative flex w-full items-end bg-cover bg-center"
         style="
           background-image: url(&quot;/assets/images/collections/magic-mushrooms-1.png&quot;);
         "
@@ -323,11 +367,13 @@
           class="inset-0 from-primary/60 absolute bg-gradient-to-t to-transparent"
         ></div>
         <div
-          class="max-w-7xl gap-6 px-5 pb-15 xl:px-29 relative mx-auto flex w-full flex-wrap items-end justify-between"
+          class="max-w-7xl gap-7 px-8 pb-10 md:gap-6 md:px-16 md:pb-15 xl:px-29 relative mx-auto flex w-full flex-col md:flex-row md:flex-wrap md:items-end md:justify-between"
         >
-          <div class="gap-7.5 flex flex-col items-start">
+          <div
+            class="contents md:flex md:flex-col md:items-start md:gap-7.5"
+          >
             <span
-              class="h-11 gap-3 rounded-2xl bg-card px-5 font-mono text-base inline-flex items-center"
+              class="order-1 h-11 gap-3 rounded-2xl bg-card px-5 font-mono text-base inline-flex items-center self-start"
             >
               <img
                 src="/assets/images/creators/shroomie.png"
@@ -336,10 +382,14 @@
               />
               Shroomie
             </span>
-            <h2 class="text-4xl font-semibold md:text-5xl">Magic Mushrooms</h2>
+            <h2
+              class="order-2 max-w-[15rem] text-[2.5rem] leading-[1.1] font-semibold md:max-w-none md:text-5xl md:leading-none"
+            >
+              Magic Mushrooms
+            </h2>
             <button
               type="button"
-              class="h-15 w-50 gap-3 rounded-2xl bg-white font-semibold text-bg hover:bg-primary hover:text-white focus-visible:outline-white flex items-center justify-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
+              class="order-4 h-15 w-full gap-3 rounded-2xl bg-white font-semibold text-bg hover:bg-primary hover:text-white focus-visible:outline-white flex items-center justify-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95 md:order-none md:w-50"
             >
               <img
                 src="/assets/icons/logo/Eye purple.svg"
@@ -349,10 +399,12 @@
               See NFT
             </button>
           </div>
-          <div class="w-74 rounded-2xl bg-card/50 p-7.5 backdrop-blur-sm">
+          <div
+            class="order-3 w-full rounded-2xl bg-card/50 p-6 backdrop-blur-sm md:order-none md:w-68 lg:w-74 lg:p-7.5"
+          >
             <p class="font-mono text-xs">Auction ends in:</p>
             <div
-              class="mt-3 gap-3 font-mono text-4xl font-bold flex items-start leading-none"
+              class="mt-3 gap-3 font-mono text-4xl font-bold flex items-start justify-between leading-none md:justify-start"
             >
               <div>
                 <span id="cd-hours">59</span>
@@ -373,12 +425,17 @@
         </div>
       </section>
 
-      <section class="container-x gap-12 py-20 flex flex-col">
+      <section
+        class="container-x gap-8 py-10 md:gap-8 lg:gap-12 lg:py-20 flex flex-col"
+      >
         <div>
           <h2 class="section-title">How It Works</h2>
-          <p class="mt-2 text-lg">Find out how to get started</p>
+          <p class="mt-2 text-base md:text-lg">Find out how to get started</p>
         </div>
-        <div id="how-list" class="gap-7.5 md:grid-cols-3 grid">
+        <div
+          id="how-list"
+          class="gap-5 md:grid-cols-3 md:gap-6 lg:gap-7.5 grid grid-cols-1"
+        >
           <article
             class="gap-7.5 rounded-3xl bg-card p-7.5 hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/20 flex flex-col items-center text-center transition duration-300"
           >
@@ -430,33 +487,33 @@
         </div>
       </section>
 
-      <section id="newsletter" class="container-x pt-10 pb-20">
+      <section id="newsletter" class="container-x pt-10 pb-10 md:pb-20">
         <div
-          class="gap-10 rounded-3xl bg-card p-6 md:grid-cols-2 md:gap-20 md:p-15 grid items-center"
+          class="gap-6 md:grid-cols-2 md:gap-8 md:rounded-3xl md:bg-card md:p-8 lg:gap-20 lg:p-15 grid grid-cols-1 items-center"
         >
           <img
             src="/assets/images/nfts/astro.png"
             alt="Astronaut reading a newspaper"
-            class="h-65 rounded-2xl md:h-78 w-full object-cover"
+            class="h-65 rounded-2xl w-full object-cover lg:h-78"
           />
-          <div class="gap-10 flex flex-col">
+          <div class="gap-6 lg:gap-10 flex flex-col">
             <div class="gap-2.5 flex flex-col">
-              <h2 class="text-3xl leading-tight font-semibold md:text-4xl">
+              <h2 class="text-3xl leading-tight font-semibold lg:text-4xl">
                 Join Our Weekly Digest
               </h2>
-              <p class="text-lg md:text-xl md:leading-relaxed">
+              <p class="text-base leading-relaxed lg:text-xl">
                 Get Exclusive Promotions &amp; Updates Straight To Your Inbox.
               </p>
             </div>
-            <form class="h-15 relative">
+            <form class="gap-4 flex flex-col lg:relative lg:block lg:h-15">
               <input
                 type="email"
                 placeholder="Enter your email here"
-                class="rounded-3xl bg-white pr-38 pl-5 text-base text-bg md:pr-52 focus:ring-primary h-full w-full outline-none focus:ring-2"
+                class="rounded-3xl bg-white px-5 text-base text-bg focus:ring-primary h-12 w-full outline-none focus:ring-2 lg:h-full lg:pr-52"
               />
               <button
                 type="submit"
-                class="top-0 right-0 w-38 gap-3 rounded-3xl bg-primary font-semibold md:w-52 hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white absolute flex h-full items-center justify-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
+                class="h-12 w-full gap-3 rounded-3xl bg-primary font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white flex items-center justify-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95 lg:top-0 lg:right-0 lg:h-full lg:w-52 lg:absolute"
               >
                 <img
                   src="/assets/icons/logo/EnvelopeSimple.svg"
@@ -473,17 +530,21 @@
 
     <footer class="bg-card">
       <div class="container-x gap-7.5 py-10 flex flex-col">
-        <div class="gap-10 md:grid-cols-4 md:gap-7.5 md:px-8 grid">
+        <div class="gap-10 lg:grid-cols-4 lg:gap-7.5 lg:px-8 grid grid-cols-1">
           <div>
-            <a href="/" class="gap-3 flex items-center">
+            <a href="/" class="gap-2.5 lg:gap-3 flex items-center">
               <img
                 src="/assets/icons/logo/Storefront.svg"
                 alt=""
-                class="h-7 w-7"
+                class="h-6 w-6 lg:h-7 lg:w-7"
               />
-              <span class="font-mono text-2xl font-bold">NFT Marketplace</span>
+              <span class="font-mono text-xl font-bold lg:text-2xl"
+                >NFT Marketplace</span
+              >
             </a>
-            <p class="mt-7.5 max-w-60 text-base leading-snug text-gray-300">
+            <p
+              class="mt-6 max-w-75 text-base leading-snug text-gray-300 md:mt-7.5 md:max-w-md lg:mt-7.5 lg:max-w-60"
+            >
               NFT marketplace UI created with Anima for Figma.
             </p>
             <p class="mt-5 text-base text-gray-300">Join our community</p>
@@ -491,48 +552,57 @@
               <img
                 src="/assets/icons/logo/DiscordLogo.svg"
                 alt="Discord"
-                class="h-7.5 w-7.5"
+                class="h-6 w-6 lg:h-7.5 lg:w-7.5"
               />
               <img
                 src="/assets/icons/logo/YoutubeLogo.svg"
                 alt="YouTube"
-                class="h-7.5 w-7.5"
+                class="h-6 w-6 lg:h-7.5 lg:w-7.5"
               />
               <img
                 src="/assets/icons/logo/TwitterLogo.svg"
                 alt="Twitter"
-                class="h-7.5 w-7.5"
+                class="h-6 w-6 lg:h-7.5 lg:w-7.5"
               />
               <img
                 src="/assets/icons/logo/InstagramLogo.svg"
                 alt="Instagram"
-                class="h-7.5 w-7.5"
+                class="h-6 w-6 lg:h-7.5 lg:w-7.5"
               />
             </div>
           </div>
           <div>
             <h3 class="font-mono text-2xl font-bold">Explore</h3>
-            <ul class="mt-7.5 space-y-5 text-base leading-snug text-gray-300">
+            <ul
+              class="mt-7.5 space-y-5 text-base leading-snug text-gray-300 md:space-y-3.5 lg:space-y-5"
+            >
               <li><a href="/#trending" class="LK">Marketplace</a></li>
               <li><a href="/#creators" class="LK">Rankings</a></li>
               <li><a href="/#newsletter" class="LK">Connect a wallet</a></li>
             </ul>
           </div>
-          <div class="md:col-span-2">
+          <div class="lg:col-span-2">
             <h3 class="font-mono text-2xl font-bold">Join Our Weekly Digest</h3>
-            <p class="mt-7.5 max-w-75 text-base leading-snug text-gray-300">
+            <p
+              class="mt-7.5 max-w-75 text-base leading-snug text-gray-300 md:max-w-lg lg:max-w-75"
+            >
               Get exclusive promotions &amp; updates straight to your inbox.
             </p>
-            <form class="mt-5 h-15 relative">
+            <form class="mt-5 md:relative md:max-w-sm lg:max-w-none">
               <input
                 type="email"
                 placeholder="Enter your email here"
-                class="rounded-3xl bg-white pl-5 pr-44 text-base text-bg focus:ring-primary h-full w-full outline-none focus:ring-2"
+                class="rounded-3xl bg-white pl-5 text-base text-bg focus:ring-primary h-12 w-full pr-5 outline-none focus:ring-2 md:h-13 md:pr-44 lg:h-15"
               />
               <button
                 type="submit"
-                class="right-0 top-0 w-44 rounded-3xl bg-primary font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white absolute h-full transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95"
+                class="mt-4 rounded-3xl bg-primary font-semibold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/40 focus-visible:outline-white h-12 w-full gap-3 flex items-center justify-center transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-95 md:top-0 md:right-0 md:mt-0 md:h-13 md:w-40 md:absolute lg:h-15 lg:w-44"
               >
+                <img
+                  src="/assets/icons/logo/EnvelopeSimple.svg"
+                  alt=""
+                  class="h-5 w-5 md:hidden"
+                />
                 Subscribe
               </button>
             </form>
