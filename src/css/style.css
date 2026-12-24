@@ -206,6 +206,9 @@
   }
 }
 @layer utilities {
+  .pointer-events-none {
+    pointer-events: none;
+  }
   .absolute {
     position: absolute;
   }
@@ -767,6 +770,9 @@
   .text-gray-400 {
     color: var(--color-gray-400);
   }
+  .text-gray-500 {
+    color: var(--color-gray-500);
+  }
   .text-green-400 {
     color: var(--color-green-400);
   }
@@ -947,8 +953,8 @@
     .md\:h-160 {
       height: calc(var(--spacing) * 160);
     }
-    .md\:h-full {
-      height: 100%;
+    .md\:h-dvh {
+      height: 100dvh;
     }
     .md\:w-10 {
       width: calc(var(--spacing) * 10);
